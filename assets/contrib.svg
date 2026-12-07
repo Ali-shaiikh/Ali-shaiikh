@@ -3392,8 +3392,19 @@
 <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.571;1" dur="2.56s" begin="clock.begin+0.000s" fill="freeze"/>
 <animateTransform attributeName="transform" type="translate" values="0 0;-3 -45" dur="1.4s" begin="clock.begin+13.608s" fill="freeze" calcMode="spline" keySplines=".5 0 .8 .4"/>
 <animate attributeName="opacity" values="1;0" dur="1.4s" begin="clock.begin+13.608s" fill="freeze"/>
+<rect x="-6.5" y="-6.5" width="13" height="13" rx="3" fill="#3b2a6b">
+<title>2026-12-06: 16 contributions</title>
+<animate attributeName="fill" values="#3b2a6b;#ffffff;#3b2a6b" dur=".7s" begin="clock.begin+6.140s"/>
+<animateTransform attributeName="transform" type="scale" values="1;1.55;1" dur=".6s" begin="clock.begin+6.140s"/>
+</rect>
+</g></g>
+<g transform="translate(942.0,129.5)"><g opacity="0">
+<animateTransform attributeName="transform" type="translate" values="-679 24;-679 24;0 0" keyTimes="0;0.620;1" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" dur="2.89s" begin="clock.begin+0.000s" fill="freeze"/>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.620;1" dur="2.89s" begin="clock.begin+0.000s" fill="freeze"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;-3 -56" dur="1.4s" begin="clock.begin+13.482s" fill="freeze" calcMode="spline" keySplines=".5 0 .8 .4"/>
+<animate attributeName="opacity" values="1;0" dur="1.4s" begin="clock.begin+13.482s" fill="freeze"/>
 <rect x="-6.5" y="-6.5" width="13" height="13" rx="3" fill="#161b22">
-<title>2026-12-06: 0 contributions</title>
+<title>2026-12-07: 0 contributions</title>
 </rect>
 </g></g>
 </g>
@@ -3446,7 +3457,7 @@
 <rect x="844.5" y="251" width="13" height="13" rx="3" fill="#8b5cf6"/>
 <rect x="861.5" y="251" width="13" height="13" rx="3" fill="#67e8f9"/>
 <text x="882.5" y="261" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#6e7681">More</text>
-<text x="51.5" y="261" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6e7681">neural contribution graph · updated 06 Dec 2026</text>
+<text x="51.5" y="261" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6e7681">neural contribution graph · updated 07 Dec 2026</text>
 </g>
 <rect x=".5" y=".5" width="999" height="282" rx="16" fill="none" stroke="#a78bfa" stroke-opacity=".25"/>
 </svg>
